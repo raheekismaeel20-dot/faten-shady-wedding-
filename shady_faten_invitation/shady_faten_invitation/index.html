@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f5ef"><meta name="description" content="دعوة شادي عميرة وفاتن شريف لمشاركتهم فرحة عقد القران">
+  <title>دعوة شادي عميرة & فاتن شريف</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700&family=Amiri:wght@400;700&family=Great+Vibes&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="locked">
+  <div class="intro" id="intro" aria-label="افتح الدعوة">
+    <div class="intro-glow"></div>
+    <div class="envelope-stage" id="envelopeStage" role="button" tabindex="0" aria-label="اضغط على ختم الظرف لفتح الدعوة">
+      <div class="envelope envelope-reference" aria-hidden="true">
+        <img class="envelope-still" src="assets/envelope-reference.webp" alt="ظرف دعوة زفاف مزخرف" draggable="false">
+        <button class="wax-seal" id="waxSeal" aria-label="اضغط على الظرف لفتح الدعوة" tabindex="-1"></button>
+      </div>
+    </div>
+    <p class="intro-caption">بكل حب… ندعوكم لمشاركتنا فرحتنا</p>
+    <button class="open-invite" id="openInvite">اضغط على الختم لفتح الدعوة <span>✧</span></button>
+    <button class="skip-intro" id="skipIntro">تخطي المقدمة</button>
+  </div>
+
+  <main id="invitation" class="invitation">
+    <section class="section-shell verse-section" id="verse">
+      <p class="bismillah verse-bismillah">بسم الله الرحمن الرحيم</p>
+      <div class="ornament">❦</div>
+      <p class="section-kicker">آية من كتاب الله</p>
+      <h2 class="verse">﴿ وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنْفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً ۚ إِنَّ فِي ذَٰلِكَ لَآيَاتٍ لِّقَوْمٍ يَتَفَكَّرُونَ ﴾</h2>
+      <p class="verse-ref">سورة الروم · الآية ٢١</p>
+      <div class="ornament">✧</div>
+    </section>
+
+    <section class="section-shell countdown-section" id="countdown">
+      <p class="section-kicker">اقترب موعد لقائنا</p><h2 class="section-title">باقي على فرحتنا</h2>
+      <div class="countdown-frame"><div class="countdown-grid" dir="ltr">
+        <div class="count-unit"><b id="days">00</b><span>يوم</span></div><i></i>
+        <div class="count-unit"><b id="hours">00</b><span>ساعة</span></div><i></i>
+        <div class="count-unit"><b id="minutes">00</b><span>دقيقة</span></div><i></i>
+        <div class="count-unit"><b id="seconds">00</b><span>ثانية</span></div>
+      </div></div>
+    </section>
+
+    <section class="section-shell calendar-section" id="calendar">
+      <p class="section-kicker">موعدنا</p><h2 class="section-title">ديسمبر 2026</h2>
+      <div class="calendar-card"><div class="calendar-weekdays"><span>الأحد</span><span>الإثنين</span><span>الثلاثاء</span><span>الأربعاء</span><span>الخميس</span><span>الجمعة</span><span>السبت</span></div>
+        <div class="calendar-days" id="calendarDays"></div>
+        <div class="calendar-note"><span class="date-dot"></span> الثلاثاء 15 ديسمبر 2026</div>
+      </div>
+    </section>
+
+    <section class="section-shell couple-section" id="couple">
+      <div class="couple-image-frame"><img src="assets/couple.webp" alt="شادي عميرة وفاتن شريف" loading="lazy" onerror="this.style.display='none'"></div>
+      <p class="section-kicker">بداية حكاية جديدة</p>
+      <h2 class="section-title names-title">شادي عميرة <span>&amp;</span> فاتن شريف</h2>
+      <p class="couple-caption">حكاية يجمعها الود، وتزهر بالمحبة، وتكتمل بوجود الأحبة.</p>
+    </section>
+
+    <section class="section-shell event-section" id="event">
+      <p class="section-kicker">تفاصيل المناسبة</p><h2 class="section-title">موعدنا مع الفرح</h2>
+      <p class="event-invite">نتشرف بدعوتكم لمشاركتنا فرحة عقد القران</p>
+      <div class="event-details">
+        <div class="event-detail"><span class="detail-symbol">◇</span><small>اليوم والتاريخ</small><strong>الثلاثاء<br>15 ديسمبر 2026</strong></div>
+        <div class="event-detail"><span class="detail-symbol">⌖</span><small>المكان</small><strong>قاعة سمر مون<br>طنطا · مصر</strong></div>
+      </div>
+    </section>
+
+    <section class="section-shell venue-section" id="venue">
+      <p class="section-kicker">يسعدنا لقاؤكم</p><h2 class="section-title">مكان فرحتنا</h2>
+      <div class="venue-photo-frame"><img src="assets/venue.webp" alt="قاعة سمر مون" loading="lazy" onerror="this.style.display='none'"></div>
+      <p class="venue-name">قاعة سمر مون · طنطا</p>
+      <div class="map-frame"><iframe title="خريطة الوصول إلى قاعة سمر مون" src="https://maps.google.com/maps?q=30.793231908036,30.952306747437&z=16&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+      <a class="gold-button" href="https://www.google.com/maps/dir/?api=1&destination=30.793231908036,30.952306747437" target="_blank" rel="noopener">احصل على الاتجاهات <span>↗</span></a>
+    </section>
+
+    <section class="section-shell rsvp-section" id="rsvp">
+      <p class="section-kicker">ننتظر ردكم بكل حب</p><h2 class="section-title">تأكيد الحضور</h2>
+      <p class="rsvp-intro">يسعدنا معرفة مشاركتكم لنا هذه المناسبة السعيدة.</p>
+      <form id="rsvpForm" class="rsvp-form" name="wedding-rsvp" method="POST" action="https://formspree.io/f/xwlblaqj">
+        <p class="bot-field" hidden><label>اترك هذا الحقل فارغًا: <input name="_gotcha"></label></p>
+        <label for="guestName">الاسم بالكامل</label>
+        <input id="guestName" name="name" type="text" maxlength="100" autocomplete="name" placeholder="اكتب اسمك بالكامل" required>
+        <fieldset><legend>هل ستتمكن من الحضور؟</legend>
+          <label class="choice"><input type="radio" name="attendance" value="حضور" required><span>بإذن الله سأحضر</span></label>
+          <label class="choice"><input type="radio" name="attendance" value="اعتذار"><span>أعتذر عن الحضور</span></label>
+        </fieldset>
+        <button class="gold-button submit-button" type="submit" id="submitRsvp">تأكيد الرد</button>
+        <p class="rsvp-status" id="rsvpStatus" role="status" aria-live="polite"></p>
+      </form>
+      <p class="after-submit" id="afterSubmit">حضوركم الكريم يزيد مناسبتنا بهجة وسعادة</p>
+    </section>
+
+    <footer class="closing-section" id="closing">
+      <div class="ornament">❧</div>
+      <h2>شادي عميرة <span>&amp;</span> فاتن شريف</h2>
+      <p>With Love, Shady &amp; Faten</p>
+    </footer>
+  </main>
+
+  <div class="music-dock" id="musicDock">
+    <button type="button" id="musicToggle" aria-label="تشغيل الموسيقى"><span id="musicIcon">▶</span></button>
+    <span id="musicLabel">تشغيل الموسيقى</span>
+    <audio id="weddingAudio" src="assets/wedding-song.mp3" preload="auto" loop></audio>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
